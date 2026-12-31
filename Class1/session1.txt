@@ -1,0 +1,41 @@
+global variables in node:-
+
+> __dirname:- name of the directory
+> __finwname:- name of the file
+> require :- function to use modules (commonjs)
+> module  :- info about current module
+> process :- info about env where the program is being excecuted
+
+// time interval set up
+setInterval(()=>{
+    console.log("hello world")
+}, 1000)
+
+// modules
+ modules.export is an object.
+ ex:- 
+ module.export.name= ['name1', 'name2']
+ module.export.random= ['random']
+
+both can be in same module export 
+
+// built in modules
+1.> os
+to import:" const os = require('os'); "
+-- gives info about os and stuff
+
+2.> path 
+ to import : "const path = require ('path');"
+-- gives path info , joins then , seperates them etc etc 
+
+3.> file access
+
+// synchronous file access
+
+ to import : "const fs= require('fs');
+ :-  to acess reading and writing to a file
+   const {readFileSync, writeFileSync} = require('fs');
+// asyunchronous file access
+:- to acess reading and writing to a file async way 
+
+    
